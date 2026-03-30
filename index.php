@@ -310,12 +310,7 @@ if (count($parts) > 1) $initials .= strtoupper(substr(end($parts), 0, 1));
   <!-- FOOTER -->
   <footer class="footer">
     <div>© 2025 <strong>Dev101</strong> — McMaster Computer Science Society</div>
-    <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;">
-      <a href="about.html" style="color:var(--txt2);font-size:11px;text-decoration:none;">About</a>
-      <a href="project.html" style="color:var(--txt2);font-size:11px;text-decoration:none;">Project</a>
-      <a href="showcase.html" style="color:var(--txt2);font-size:11px;text-decoration:none;">Showcase</a>
-      <a href="developmentPlan.html" style="color:var(--txt2);font-size:11px;text-decoration:none;">Development Plan</a>
-    </div>
+    <div>CSS Student Assignment Manager · Prototype v1.0</div>
   </footer>
 
   <script src="js/app.js"></script>
